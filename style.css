@@ -1,0 +1,76 @@
+
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      color:white;
+      background-color: rgba(0, 0, 0, 0.859);
+    }
+
+    header {
+     
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+      padding: 20px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;  
+      gap: 40px;
+    }
+
+   .poki {
+  border: 2px solid black;
+  height: auto;
+  width: 100%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 30px;
+  padding: 3vh 20px;
+background: linear-gradient(to top, #64a347f2, #7acac6, orange);}
+
+
+ .box {
+  border: 2px solid black;
+  height: 260px;       /* increased height */
+  width: 210px;        /* increased width */
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: #03050b 0px 0px 10px, #480cbebe 0px 5px 30px;
+}
+
+.box > img {
+  margin-top: 10px;
+  width: 170px;       /* increased width */
+  height: 185px;      /* increased height */
+}
+
+.box > button {
+  margin-top: 10px;
+  width: 130px;        /* increased width */
+  padding: 12px 25px;  /* increased padding */
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;     /* increased font size */
+  color: white;
+  background: linear-gradient(to top, #000341, #FF336B);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ff00cc, 0 0 20px #3333ff;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.box > button:hover {
+  box-shadow: 0 0 20px #ff00cc, 0 0 40px #3333ff;
+  transform: scale(1.05);
+}
+.box:hover {
+  box-shadow: 0 0 20px #ff00cc, 0 0 40px #3333ff;
+  transform: scale(1.05);
+
+}
+
+  
